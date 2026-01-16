@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi 👋 I'm Ramchandra Sharma
 
-<!--
-**aniket959796/aniket959796** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
+- Software Developer passionate about building **scalable backend systems**
+- Experience in **.NET and Node.js** for API and service development
+- Hands-on with **React** for frontend applications
+- Exploring **AI-powered automation** and intelligent workflows
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Backend
+- **.NET / C#** (ASP.NET Web API, batch processing)
+- **Node.js / Express**
+
+### Frontend
+- **React**
+- Tailwind CSS
+
+### Databases
+- MongoDB
+- SQL Server
+
+### AI & Automation
+- LLM integrations (RFP generation, proposal parsing)
+- AI-assisted decision support systems
+
+### Tools
+- Git & GitHub
+- Postman
+- VS Code, Visual Studio
+
+## 🚀 Featured Project
+### AI-Powered RFP Management System
+- AI-assisted RFP creation from natural language input
+- Vendor management and email-based RFP distribution
+- AI parsing of vendor proposals
+- Proposal comparison and recommendation
+- Built using **React, Node.js, MongoDB, AI APIs**
+
+## 🎯 Currently Learning
+- Advanced backend architecture
+- AI-driven data processing
+- System design best practices
+
+## 📫 Connect With Me
+- GitHub: https://github.com/aniket959796
