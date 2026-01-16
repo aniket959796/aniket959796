@@ -4,12 +4,13 @@
 - Software Developer passionate about building **scalable backend systems**
 - Experience in **.NET and Node.js** for API and service development
 - Hands-on with **React** for frontend applications
+- Working with **relational and NoSQL databases**
 - Exploring **AI-powered automation** and intelligent workflows
 
 ## 🛠️ Tech Stack
 
 ### Backend
-- **.NET / C#** (ASP.NET Web API, batch processing)
+- **.NET / C#** (ASP.NET Web API, batch processing, background services)
 - **Node.js / Express**
 
 ### Frontend
@@ -17,8 +18,8 @@
 - Tailwind CSS
 
 ### Databases
-- MongoDB
-- SQL Server
+- **MongoDB** (NoSQL, document-based)
+- **SQL Server** (Relational database, queries & schema design)
 
 ### AI & Automation
 - LLM integrations (RFP generation, proposal parsing)
